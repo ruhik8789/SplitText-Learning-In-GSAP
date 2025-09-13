@@ -15,7 +15,7 @@ gsap.from(split.chars, {
     stagger: {
         amount: 2,
         from: "random",
-        // repeat: -1,
+        repeat: -1,
         yoyo: true
     },
     // duration: 1,
